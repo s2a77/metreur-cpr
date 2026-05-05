@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-ssr
+.vercel
+.env
+.env.local
+.DS_Store
+*.log
+.vite
+
+# TypeScript build artifacts
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Claude Code local state
+.claude/
